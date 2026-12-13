@@ -1,7 +1,8 @@
 ## Hello There 👋, I'm <a href="https://github.com/Viriyadhi" target="_blank">Viriyadhi</a>!
 
-<a href="https://www.linkedin.com/in/tjan-viriyadhi-68a663224/" target="_blank"><img align="left" alt="Aakarsh B | LinkedIn" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/linkedin.svg" />
-<a href="https://www.instagram.com/viriyadhi_sidharta/" target="_blank"><img align="left" alt="Viriyadhi | Instagram" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/insta.svg" />
+<a href="https://www.linkedin.com/in/tjan-viriyadhi-68a663224/" target="_blank"><img align="left" alt="Aakarsh B | LinkedIn" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/linkedin.svg" /></a>
+<a href="https://www.instagram.com/viriyadhi_sidharta/" target="_blank"><img align="left" alt="Viriyadhi | Instagram" width="22px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/insta.svg" /></a>
+<a href="https://pda.104.com.tw/profile/share/jM0sAuH1wjVR1XTUpeYxflOuMgr61EsP">104</a>
 
 <br />
 <br />
@@ -17,6 +18,10 @@
 <img align="left" alt="NodeJs" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
 <img align="left" alt="git" width="26px" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"/>
 <img align="left" alt="GitHub" width="26px" src="https://github.com/Aakarsh-B/trying-repos/blob/master/github.svg" />
+<img align="left" alt="Python" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+<img align="left" alt="Zed" width="26px" src="https://cdn.simpleicons.org/zedindustries/60A5FA" />
+<img align="left" alt="Linux" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
+<img align="left" alt="Debian Server" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" />
 <br />
 <br />
   
